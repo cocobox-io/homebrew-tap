@@ -1,6 +1,6 @@
 cask "cocobox" do
-  version "0.16.0"
-  sha256 "7038b973d0cb7fde1e923fc1b2cdec2f04722f63e96029b682e5c97d070ad40f"
+  version "0.16.1"
+  sha256 "47b178fa13cb7b2834fdd1b32c54f9e17411a670fdfbdbfc61b4522851ae16ca"
 
   url "https://releases.cocobox.io/darwin-aarch64/Cocobox_#{version}_aarch64.dmg"
   name "Cocobox"
