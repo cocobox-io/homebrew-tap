@@ -1,8 +1,17 @@
 cask "cocobox" do
   version "0.17.3"
-  sha256 "5a1cd8b2ec99984d7fabbc2f55ad4ae0e19cfc8b62f74056fad025058208a678"
 
-  url "https://releases.cocobox.io/darwin-aarch64/Cocobox_#{version}_aarch64.dmg"
+  on_arm do
+    sha256 "5a1cd8b2ec99984d7fabbc2f55ad4ae0e19cfc8b62f74056fad025058208a678"
+
+    url "https://releases.cocobox.io/darwin-aarch64/Cocobox_#{version}_aarch64.dmg"
+  end
+  on_intel do
+    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+
+    url "https://releases.cocobox.io/darwin-x86_64/Cocobox_#{version}_x64.dmg"
+  end
+
   name "Cocobox"
   desc "Run AI coding agents side by side, each on its own branch"
   homepage "https://cocobox.io/"
@@ -15,8 +24,7 @@ cask "cocobox" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: ">= :big_sur"
 
   app "Cocobox.app"
 

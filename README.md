@@ -1,7 +1,7 @@
 # Cocobox Homebrew tap
 
 [Cocobox](https://cocobox.io) runs AI coding agents side by side, each on its own branch.
-Mac (Apple Silicon).
+Mac (Apple Silicon and Intel), macOS 11 or later.
 
 ```sh
 brew tap cocobox-io/tap
@@ -21,5 +21,5 @@ Issues: https://github.com/cocobox-io/cocobox/issues.
 
 ## Maintainers
 
-After each release: `./bump.sh` (reads https://releases.cocobox.io/latest.json, or pass a version),
+After each release, once its DMGs are live: `./bump.sh <version>` (both DMGs' sha256),
 then commit and push. CI could run it on a schedule; not set up.
