@@ -1,13 +1,13 @@
 cask "cocobox" do
-  version "0.18.1"
+  version "0.18.2"
 
   on_arm do
-    sha256 "53f7ba3483b91b5d5b606ed9cf1d29f5dc8ff9294f9b4d68c704be59f5b5284e"
+    sha256 "4595a592fc507e7496ff73320200c55b7601b58ec43521adc85cbadf70a98dc4"
 
     url "https://releases.cocobox.io/darwin-aarch64/Cocobox_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "799e5dc3e16726ddd246a70568feaa3601593ac89057818427cc4f45dc97f4fa"
+    sha256 "7556befd867cb90c89a3b46faa51b7391ab3e615fe7f5a8d0d51c932291dc7e8"
 
     url "https://releases.cocobox.io/darwin-x86_64/Cocobox_#{version}_x64.dmg"
   end
